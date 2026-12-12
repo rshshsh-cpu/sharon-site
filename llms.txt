@@ -4,6 +4,7 @@
 
 ## דפים
 - [דף הבית](https://sharon-rahamim.pages.dev/): מי היא, במה היא מטפלת, איך נראה הטיפול, שעות וכתובת
+- [ריפוי בעיסוק פרטי בראשון לציון](https://sharon-rahamim.pages.dev/private-occupational-therapy/)
 - [תסמונת התעלה הקרפלית](https://sharon-rahamim.pages.dev/carpal-tunnel/)
 - [שבר בכף היד ובשורש כף היד](https://sharon-rahamim.pages.dev/hand-wrist-fracture/)
 - [פציעות גידים ועצבים](https://sharon-rahamim.pages.dev/tendon-injury/)
