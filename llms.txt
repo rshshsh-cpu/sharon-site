@@ -1,6 +1,6 @@
 # שרון רחמים - ריפוי בעיסוק ושיקום כף יד
 
-> שרון רחמים היא מרפאה בעיסוק (B.O.T, בוגרת אוניברסיטת תל אביב) עם קליניקה פרטית בראשון לציון, ברחוב הרב נריה 14. יש לה כ-30 שנות ניסיון בשיקום כף היד, האצבעות, שורש כף היד והמרפק. האתר הרשמי: https://sharon-rahamim.pages.dev/ . קביעת תור: 052-480-2299 או וואטסאפ.
+> שרון רחמים היא מרפאה בעיסוק (B.O.T, בוגרת אוניברסיטת תל אביב) עם קליניקה פרטית בראשון לציון, ברחוב הרב נריה 14. יש לה כ-30 שנות ניסיון בשיקום כף היד, האצבעות, שורש כף היד והמרפק. האתר הרשמי: https://sharon-rahamim.co.il/ . קביעת תור: 052-480-2299 או וואטסאפ.
 
 ## פרטים עיקריים
 - מקצוע: מרפאה בעיסוק, מתמחה בשיקום כף היד והגפה העליונה
@@ -43,26 +43,26 @@
 - באילו ימים אפשר להגיע? ראשון, שלישי ורביעי, בתיאום מראש.
 
 ## דפים
-- [דף הבית](https://sharon-rahamim.pages.dev/): מי היא, במה היא מטפלת, איך נראה הטיפול, ימי קבלה וכתובת
-- [ריפוי בעיסוק פרטי בראשון לציון](https://sharon-rahamim.pages.dev/private-occupational-therapy/): מה כולל טיפול פרטי, איך מתחילים ושאלות נפוצות
-- [תסמונת התעלה הקרפלית](https://sharon-rahamim.pages.dev/carpal-tunnel/): נימול וכאב, סד לילה אישי, שיקום אחרי ניתוח שחרור
-- [שבר באצבעות, בכף היד ובשורש כף היד](https://sharon-rahamim.pages.dev/hand-wrist-fracture/): החזרת תנועה, כוח ותפקוד אחרי גבס או ניתוח
-- [שבר בשורש כף היד](https://sharon-rahamim.pages.dev/wrist-fracture/): רדיוס וסקפואיד, אחרי גבס או ניתוח עם פלטה
-- [שבר במרפק](https://sharon-rahamim.pages.dev/elbow-fracture/): יישור, כיפוף וסיבוב האמה אחרי קיבוע או ניתוח
-- [שיקום אחרי ניתוח ביד](https://sharon-rahamim.pages.dev/post-surgery-rehab/): תנועה, כוח, נפיחות וצלקת
-- [פציעות גידים ועצבים](https://sharon-rahamim.pages.dev/tendon-injury/): אחרי חתך, קרע או תיקון גיד, בתיאום עם המנתח
-- [אצבע הדק (טריגר פינגר)](https://sharon-rahamim.pages.dev/trigger-finger/): סד אצבע אישי, תרגילים ושיקום אחרי זריקה או ניתוח
-- [מלאט פינגר (אצבע פטיש)](https://sharon-rahamim.pages.dev/mallet-finger/): סד מותאם, מעקב ושיקום
-- [דה קרוון](https://sharon-rahamim.pages.dev/de-quervain/): כאב בצד האגודל, סד אגודל אישי ותרגילים
-- [דלקות בגידים ביד ובשורש כף היד](https://sharon-rahamim.pages.dev/tendinitis/): הפחתת עומס, סד ותרגילים
-- [שחיקה בבסיס האגודל](https://sharon-rahamim.pages.dev/thumb-arthritis/): סד, שמירה על המפרק וחיזוק
-- [סדים אישיים](https://sharon-rahamim.pages.dev/custom-splints/): סדים לכף היד, לשורש כף היד ולאצבעות
+- [דף הבית](https://sharon-rahamim.co.il/): מי היא, במה היא מטפלת, איך נראה הטיפול, ימי קבלה וכתובת
+- [ריפוי בעיסוק פרטי בראשון לציון](https://sharon-rahamim.co.il/private-occupational-therapy/): מה כולל טיפול פרטי, איך מתחילים ושאלות נפוצות
+- [תסמונת התעלה הקרפלית](https://sharon-rahamim.co.il/carpal-tunnel/): נימול וכאב, סד לילה אישי, שיקום אחרי ניתוח שחרור
+- [שבר באצבעות, בכף היד ובשורש כף היד](https://sharon-rahamim.co.il/hand-wrist-fracture/): החזרת תנועה, כוח ותפקוד אחרי גבס או ניתוח
+- [שבר בשורש כף היד](https://sharon-rahamim.co.il/wrist-fracture/): רדיוס וסקפואיד, אחרי גבס או ניתוח עם פלטה
+- [שבר במרפק](https://sharon-rahamim.co.il/elbow-fracture/): יישור, כיפוף וסיבוב האמה אחרי קיבוע או ניתוח
+- [שיקום אחרי ניתוח ביד](https://sharon-rahamim.co.il/post-surgery-rehab/): תנועה, כוח, נפיחות וצלקת
+- [פציעות גידים ועצבים](https://sharon-rahamim.co.il/tendon-injury/): אחרי חתך, קרע או תיקון גיד, בתיאום עם המנתח
+- [אצבע הדק (טריגר פינגר)](https://sharon-rahamim.co.il/trigger-finger/): סד אצבע אישי, תרגילים ושיקום אחרי זריקה או ניתוח
+- [מלאט פינגר (אצבע פטיש)](https://sharon-rahamim.co.il/mallet-finger/): סד מותאם, מעקב ושיקום
+- [דה קרוון](https://sharon-rahamim.co.il/de-quervain/): כאב בצד האגודל, סד אגודל אישי ותרגילים
+- [דלקות בגידים ביד ובשורש כף היד](https://sharon-rahamim.co.il/tendinitis/): הפחתת עומס, סד ותרגילים
+- [שחיקה בבסיס האגודל](https://sharon-rahamim.co.il/thumb-arthritis/): סד, שמירה על המפרק וחיזוק
+- [סדים אישיים](https://sharon-rahamim.co.il/custom-splints/): סדים לכף היד, לשורש כף היד ולאצבעות
 
 ## שאלות שמטופלים שואלים
-- [יד נוקשה ונפוחה אחרי הורדת גבס](https://sharon-rahamim.pages.dev/after-cast/): מה תקין, מתי לפנות לרופא ומה עושים בבית
-- [ריפוי בעיסוק או פיזיותרפיה אחרי פגיעה ביד?](https://sharon-rahamim.pages.dev/ot-or-physiotherapy/): ההבדל בין המקצועות ומתי פונים לשיקום כף יד
-- [נימול בידיים בלילה](https://sharon-rahamim.pages.dev/hand-numbness-at-night/): למה זה קורה, הקשר לתעלה הקרפלית ומתי לפנות לרופא
-- [כמה זמן לוקח השיקום אחרי שבר בשורש כף היד?](https://sharon-rahamim.pages.dev/wrist-fracture-recovery-time/): שלבי ההחלמה ומה משפיע על משך השיקום
+- [יד נוקשה ונפוחה אחרי הורדת גבס](https://sharon-rahamim.co.il/after-cast/): מה תקין, מתי לפנות לרופא ומה עושים בבית
+- [ריפוי בעיסוק או פיזיותרפיה אחרי פגיעה ביד?](https://sharon-rahamim.co.il/ot-or-physiotherapy/): ההבדל בין המקצועות ומתי פונים לשיקום כף יד
+- [נימול בידיים בלילה](https://sharon-rahamim.co.il/hand-numbness-at-night/): למה זה קורה, הקשר לתעלה הקרפלית ומתי לפנות לרופא
+- [כמה זמן לוקח השיקום אחרי שבר בשורש כף היד?](https://sharon-rahamim.co.il/wrist-fracture-recovery-time/): שלבי ההחלמה ומה משפיע על משך השיקום
 
 ## פרופילים רשמיים
 - [פרופיל העסק בגוגל מפות](https://maps.app.goo.gl/RUmNpomJ3WUQEmzW7)

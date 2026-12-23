@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sharon-rahamim.pages.dev/sitemap.xml
+Sitemap: https://sharon-rahamim.co.il/sitemap.xml
